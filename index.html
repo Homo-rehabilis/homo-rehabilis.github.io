@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homo rehabilis — 自然に還りゆくヒト</title>
+  <style>
+    :root {
+      --bg-color: #f9f8f4;
+      --text-main: #222522;
+      --text-sub: #5c635c;
+      --border-color: #dcdad0;
+      --hover-bg: #f0efe8;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", "Georgia", serif;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 80px 24px 100px;
+    }
+
+    header {
+      margin-bottom: 64px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: normal;
+      letter-spacing: 0.04em;
+      margin: 0 0 12px 0;
+    }
+
+    .subtitle-en {
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--text-sub);
+      margin: 0 0 4px 0;
+    }
+
+    .subtitle-ja {
+      font-size: 0.95rem;
+      color: var(--text-sub);
+      margin: 0;
+    }
+
+    .links-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .link-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      padding: 24px 28px;
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      transition: background-color 0.25s ease, transform 0.2s ease;
+    }
+
+    .link-card:hover {
+      background-color: var(--hover-bg);
+      transform: translateY(-2px);
+    }
+
+    .link-title {
+      font-size: 1.25rem;
+      margin: 0 0 6px 0;
+      letter-spacing: 0.02em;
+    }
+
+    .link-desc {
+      font-size: 0.92rem;
+      color: var(--text-sub);
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    .greek {
+      font-family: "Times New Roman", "Georgia", serif;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Homo rehabilis:</h1>
+      <p class="subtitle-en">who reduce themselves to Nature</p>
+      <p class="subtitle-ja">自然に還りゆくヒト</p>
+    </header>
+
+    <main>
+      <ul class="links-list">
+        <li>
+          <a href="./essays/" class="link-card">
+            <h2 class="link-title">Homo rehabilis</h2>
+            <p class="link-desc">自然に還りゆくヒト<br>microbial anthropological essays</p>
+          </a>
+        </li>
+
+        <li>
+          <a href="./physika/" class="link-card">
+            <h2 class="link-title">Physika of Numbers as Tones</h2>
+            <p class="link-desc">数と音の自然学<br><span class="greek">Περὶ φυσικῶν τῶν ἀριθμῶν ὡς τόνων</span></p>
+          </a>
+        </li>
+
+        <li>
+          <a href="./soul-symbiosis/" class="link-card">
+            <h2 class="link-title">Soul Symbiosis</h2>
+            <p class="link-desc">explore the Just Intonation system as a universal language of Nature based on the harmonic series.</p>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://github.io" class="link-card">
+            <h2 class="link-title">Extended Just Intonation Synthesizer</h2>
+            <p class="link-desc">純正律カリンバ・シンセサイザー</p>
+          </a>
+        </li>
+      </ul>
+    </main>
+  </div>
+</body>
+</html>
