@@ -1,9 +1,12 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Homo rehabilis — 自然に還りゆくヒト</title>
+  <title>Homo rehabilis: who reduce themselves to Nature</title>
+  <link rel="alternate" hreflang="en" href="https://github.io" />
+  <link rel="alternate" hreflang="ja" href="https://github.io" />
+  <link rel="alternate" hreflang="x-default" href="https://github.io" />
   <style>
     :root {
       --bg-color: #f9f8f4;
@@ -26,7 +29,28 @@
     .container {
       max-width: 680px;
       margin: 0 auto;
-      padding: 80px 24px 100px;
+      padding: 48px 24px 100px;
+    }
+
+    .lang-nav {
+      text-align: right;
+      margin-bottom: 40px;
+      font-size: 0.9rem;
+    }
+
+    .lang-nav span {
+      color: var(--text-main);
+      font-weight: bold;
+    }
+
+    .lang-nav a {
+      color: var(--text-sub);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .lang-nav a:hover {
+      color: var(--text-main);
     }
 
     header {
@@ -125,6 +149,10 @@
 </head>
 <body>
   <div class="container">
+    <nav class="lang-nav">
+      <span>English</span> / <a href="./ja/">日本語</a>
+    </nav>
+
     <header>
       <h1>Homo rehabilis:</h1>
       <p class="subtitle-en">who reduce themselves to Nature</p>
