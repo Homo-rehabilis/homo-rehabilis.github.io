@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -236,7 +236,7 @@
       <nav class="lang-nav">
         <a href="../">English</a> / <span>日本語</span>
       </nav>
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">☾ Dark</button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle Light Mode">☀ Light</button>
     </div>
 
     <header>
@@ -252,20 +252,20 @@
         <li>
           <a href="./essays/" class="link-card">
             <h2 class="link-title">Homo rehabilis</h2>
-            <p class="link-desc"><span class="en-sub">who reduse themself to Nature</span></p>
+            <p class="link-desc"><span class="en-sub">who reduce themself to Nature</span></p>
             <p class="link-desc"><span class="en-sub">自然に還りゆくヒト</span></p>
           </a>
         </li>
 
         <li>
-          <a href="https://homo-rehabilis.github.io/Physika/ja/" class="link-card">
+          <a href="https://homo-rehabilis.github.io/Physika/ja/index.html" class="link-card">
             <h2 class="link-title">数と音の自然学</h2>
             <p class="link-desc"><span class="en-sub">Physika of Numbers as Tones</span><br><span class="greek">Περὶ φυσικῶν τῶν ἀριθμῶν ὡς τόνων</span></p>
           </a>
         </li>
 
         <li>
-          <a href="https://homo-rehabilis.github.io/symbiosis/ja/" class="link-card">
+          <a href="./symbiosis/" class="link-card">
             <h2 class="link-title">Soul Symbiosis</h2>
             <p class="link-desc">自然倍音列に基づく自然界の普遍言語として拡張純正律システムを探求する楽曲集</p>
           </a>
@@ -297,16 +297,12 @@
       toggleBtn.textContent = isDark ? '☀ Light' : '☾ Dark';
     }
 
-    if (savedTheme) {
-      root.setAttribute('data-theme', savedTheme);
-      updateButton(savedTheme === 'dark');
-    } else {
-      updateButton(window.matchMedia('(prefers-color-scheme: dark)').matches);
-    }
+    const initialTheme = savedTheme || 'dark';
+    root.setAttribute('data-theme', initialTheme);
+    updateButton(initialTheme === 'dark');
 
     toggleBtn.addEventListener('click', () => {
-      const currentDark = root.getAttribute('data-theme') === 'dark' ||
-        (!root.hasAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      const currentDark = root.getAttribute('data-theme') === 'dark';
       const nextTheme = currentDark ? 'light' : 'dark';
       root.setAttribute('data-theme', nextTheme);
       localStorage.setItem('theme', nextTheme);
