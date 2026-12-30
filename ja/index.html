@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>自然に還りゆくヒト — Homo rehabilis</title>
+  <link rel="alternate" hreflang="en" href="https://github.io" />
+  <link rel="alternate" hreflang="ja" href="https://github.io" />
+  <link rel="alternate" hreflang="x-default" href="https://github.io" />
+  <style>
+    :root {
+      --bg-color: #f9f8f4;
+      --text-main: #222522;
+      --text-sub: #5c635c;
+      --border-color: #dcdad0;
+      --hover-bg: #f0efe8;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", "Georgia", serif;
+      line-height: 1.9;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 24px 100px;
+    }
+
+    .lang-nav {
+      text-align: right;
+      margin-bottom: 40px;
+      font-size: 0.9rem;
+    }
+
+    .lang-nav span {
+      color: var(--text-main);
+      font-weight: bold;
+    }
+
+    .lang-nav a {
+      color: var(--text-sub);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .lang-nav a:hover {
+      color: var(--text-main);
+    }
+
+    header {
+      margin-bottom: 64px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      font-weight: normal;
+      letter-spacing: 0.06em;
+      margin: 0 0 12px 0;
+    }
+
+    .subtitle-en {
+      font-size: 1rem;
+      font-style: italic;
+      color: var(--text-sub);
+      margin: 0;
+    }
+
+    .links-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .link-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      padding: 24px 28px;
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      transition: background-color 0.25s ease, transform 0.2s ease;
+    }
+
+    .link-card:hover {
+      background-color: var(--hover-bg);
+      transform: translateY(-2px);
+    }
+
+    .link-title {
+      font-size: 1.2rem;
+      margin: 0 0 6px 0;
+      letter-spacing: 0.03em;
+    }
+
+    .link-desc {
+      font-size: 0.92rem;
+      color: var(--text-sub);
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    .greek {
+      font-family: "Times New Roman", "Georgia", serif;
+      font-style: italic;
+    }
+
+    footer {
+      margin-top: 72px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border-color);
+      font-size: 0.92rem;
+      color: var(--text-sub);
+    }
+
+    .author-label {
+      font-size: 0.82rem;
+      letter-spacing: 0.05em;
+      margin: 0 0 6px 0;
+    }
+
+    .author-name {
+      font-size: 1.05rem;
+      color: var(--text-main);
+      margin: 0 0 12px 0;
+    }
+
+    .author-bio {
+      margin: 0;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="lang-nav">
+      <a href="../">English</a> / <span>日本語</span>
+    </nav>
+
+    <header>
+      <h1>自然に還りゆくヒト</h1>
+      <p class="subtitle-en">Homo rehabilis: who reduce themselves to Nature</p>
+    </header>
+
+    <main>
+      <ul class="links-list">
+        <li>
+          <a href="./essays/" class="link-card">
+            <h2 class="link-title">自然に還りゆくヒト</h2>
+            <p class="link-desc">Homo rehabilis — 微生物人類学的エッセイ</p>
+          </a>
+        </li>
+
+        <li>
+          <a href="./physika/" class="link-card">
+            <h2 class="link-title">数と音の自然学</h2>
+            <p class="link-desc">Physika of Numbers as Tones<br><span class="greek">Περὶ φυσικῶν τῶν ἀριθμῶν ὡς τόνων</span></p>
+          </a>
+        </li>
+
+        <li>
+          <a href="./soul-symbiosis/" class="link-card">
+            <h2 class="link-title">Soul Symbiosis（魂の共生）</h2>
+            <p class="link-desc">倍音列に基づく自然界の普遍言語としての純正律体系を探求する</p>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://github.io" class="link-card">
+            <h2 class="link-title">純正律カリンバ・シンセサイザー</h2>
+            <p class="link-desc">Extended Just Intonation Synthesizer</p>
+          </a>
+        </li>
+      </ul>
+    </main>
+
+    <footer>
+      <p class="author-label">著者 / Author:</p>
+      <p class="author-name">根津耕昌 / Kousuke NEZU</p>
+      <p class="author-bio">ナチュラリスト。農から未来を見つめなおすリトルプレス『農藝ハンドブック』等を刊行中のあらたま◎農藝舎主人。訳書に『Standing in balance, walking the Earth. 地球と暮らす調和した道』（マリーズ・デュマ著）があります。（A Japanese Naturalist. Also known as the director of a small-scale publishing named "Aratama Nougeisha". My nature is Nature.）</p>
+    </footer>
+  </div>
+</body>
+</html>
