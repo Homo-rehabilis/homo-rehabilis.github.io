@@ -222,6 +222,24 @@
 
     .nav-bottom a { color: var(--text-main); text-decoration: none; }
     .nav-bottom a:hover { color: var(--accent-color); }
+    .doi-meta {
+      margin-top: 16px;
+      font-family: "Montserrat", "Zen Kaku Gothic Antique", sans-serif;
+      font-size: 0.85rem;
+      color: var(--text-sub);
+    }
+
+    .doi-meta a {
+      color: var(--accent-color);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s ease;
+    }
+
+    .doi-meta a:hover {
+      border-bottom-color: var(--accent-color);
+    }
+
   </style>
 </head>
 <body>
@@ -236,6 +254,7 @@
       <p class="series-gr">Περὶ φυσικῶν τῶν ἀριθμῶν ὡς τόνων</p>
       <blockquote class="epigraph">「音樂の由來するものは遠し、度量に於いて生じ、太一に於いて本づく」『呂氏春秋』「大樂」</blockquote>
       <h1>第１章：普遍的調和比例の定義</h1>
+      <p class="doi-meta">DOI: <a href="https://doi.org" target="_blank" rel="noopener">10.5281/zenodo.25782932</a></p>
     </header>
 
     <nav class="chapter-toc" aria-label="章内目次">
